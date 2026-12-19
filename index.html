@@ -1,254 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StoreCue Privacy Policy</title>
-
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
-      margin: auto;
-      padding: 40px 20px;
-      line-height: 1.7;
-      color: #222;
-      background-color: #f9f9f9;
-    }
-
-    h1 {
-      color: #111;
-      border-bottom: 2px solid #ddd;
-      padding-bottom: 10px;
-    }
-
-    h2 {
-      margin-top: 40px;
-      color: #333;
-    }
-
-    ul {
-      padding-left: 20px;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    .container {
-      background: white;
-      padding: 40px;
-      border-radius: 10px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-    }
-
-    p {
-      margin-bottom: 16px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpotCue Privacy Policy</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:0 auto;padding:32px 20px;color:#1c2420;background:#fff}
+h1{line-height:1.2}h2{margin-top:2em;font-size:1.3em}h3{margin-bottom:.2em}
+.id{border:1px solid #ccd5d0;border-radius:8px;padding:12px 18px}
+.id p{margin:.3em 0;overflow-wrap:anywhere}
+</style>
 </head>
-
 <body>
-  <div class="container">
+<h1>SpotCue Privacy Policy</h1>
+<div class="id">
+<p><strong>App name:</strong> SpotCue (listed on Google Play as "SpotCue: Store Reminder List", formerly StoreCue)</p>
+<p><strong>Google Play package name:</strong> com.smtech.shopcue</p>
+<p><strong>Developer:</strong> Khyberix</p>
+<p><strong>Privacy contact:</strong> <a href="mailto:dev.owaismustafa@gmail.com">dev.owaismustafa@gmail.com</a></p>
+<p><strong>Effective date:</strong> May 18, 2026</p>
+<p><strong>Last updated:</strong> December 19, 2026</p>
+</div>
 
-    <h1>Privacy Policy – StoreCue</h1>
+<p>This privacy policy applies to the SpotCue mobile app for Android, published on Google Play by Khyberix ("we", "us", "our"). SpotCue reminds you about errands when you are near, arriving at or leaving a place you chose. This policy explains what data the app accesses, where it is stored, and who else receives it.</p>
 
-    <p><strong>Effective Date:</strong> May 18, 2026</p>
+<p><strong>In short:</strong> SpotCue has no account and no servers of ours. Your errands, saved places and settings stay on your device. The only data that leaves your device is what is needed to search for places, show maps, listen to a voice reminder and process a purchase, and that goes to Google as described in section 6. There is no advertising and no analytics or crash-reporting service in the app.</p>
 
-    <p>
-      StoreCue respects your privacy and is committed to protecting your information.
-      This Privacy Policy explains how the app collects, uses, and stores information
-      when you use the application.
-    </p>
+<h2>1. Location data</h2>
+<p><strong>SpotCue accesses, collects and uses location data to remind you about your errands when you are near a place you saved, even when the app is closed or not in use.</strong></p>
+<h3>What we access and collect</h3>
+<ul>
+<li><strong>Precise location</strong> (ACCESS_FINE_LOCATION)</li>
+<li><strong>Approximate location</strong> (ACCESS_COARSE_LOCATION)</li>
+<li><strong>Background location</strong> (ACCESS_BACKGROUND_LOCATION), meaning location accessed while the app is closed or not in use</li>
+<li><strong>Saved places</strong> that you add to an errand, including their coordinates</li>
+<li><strong>Location logs</strong>: a diagnostic history kept on your device that records the time, your coordinates at that moment, the distance to the target place and the outcome of each check, so reminders can be debugged</li>
+</ul>
+<h3>How we collect it</h3>
+<p>Location comes from your device's location services after you grant permission. SpotCue watches for you entering, leaving or passing a boundary (a geofence) around each place you saved, and checks your position on your device. Reminders can fire without an internet connection.</p>
+<h3>How we use it</h3>
+<ul>
+<li>To detect when you are near, arriving at or leaving a saved place</li>
+<li>To trigger errand reminders</li>
+<li>To show the distance to your nearest stop in the app</li>
+<li>To improve the accuracy and reliability of those reminders</li>
+</ul>
+<p>We do not use location data for advertising.</p>
+<h3>How it is stored and shared</h3>
+<p>Saved places and location logs are stored on your device only. We do not receive them, and we do not sell your location data or share it with advertisers. Your location is sent off your device only when you use a feature that needs it, such as place search near you, finding nearby stores for a category reminder, or showing the map. Those requests go to Google and are described in section 6.</p>
+<h3>Your control</h3>
+<p>You can refuse or withdraw location permission at any time in your device settings under Apps &gt; SpotCue &gt; Permissions &gt; Location. Without it, location-based reminders will not work.</p>
 
-    <h2>1. Information We Collect</h2>
+<h2>2. Other data stored by the app</h2>
+<p>All of this is stored on your device:</p>
+<ul>
+<li>Errand lists and their items, and the reminders you create</li>
+<li>Reminder settings and app preferences</li>
+<li>Notification history</li>
+<li>Whether you have unlocked SpotCue Pro on this device</li>
+</ul>
+<p>SpotCue does not ask for your name, email address, phone number or any account.</p>
 
-    <p>
-      StoreCue is designed to function primarily using local device storage.
-    </p>
+<h2>3. Voice reminders</h2>
+<p>If you choose to create a reminder by voice, SpotCue asks for microphone access (RECORD_AUDIO) and uses Android's built-in speech recognition to turn what you say into text. SpotCue does not record or save your audio. The recognized text becomes a draft reminder that you can review before saving. Depending on your device and settings, the speech recognition service (usually provided by Google) may process your audio on the device or send it to its servers, under its own privacy policy. Microphone access is optional and only used while you are dictating.</p>
 
-    <p>The app may collect and store the following information:</p>
+<h2>4. Notifications</h2>
+<p>SpotCue creates notifications on your device for your errand reminders, including snooze and dismiss actions. They are used only for reminders and are not sent through any server.</p>
 
-    <h3>Location Information</h3>
+<h2>5. Permissions</h2>
+<ul>
+<li><strong>Location (precise, approximate and background):</strong> to detect nearby saved places and trigger reminders</li>
+<li><strong>Notifications:</strong> to show reminders</li>
+<li><strong>Foreground service (location):</strong> to keep location monitoring running reliably, shown as an ongoing notification while active</li>
+<li><strong>Microphone (optional):</strong> only for voice reminders</li>
+<li><strong>Internet and network state:</strong> to search for places, load maps and check whether you are online. Reminders do not depend on being online</li>
+<li><strong>Run at startup:</strong> to resume monitoring after your device restarts</li>
+<li><strong>Alarms, wake lock and vibration:</strong> to deliver reminders and snoozes on time</li>
+<li><strong>Google Play Billing:</strong> to process an optional SpotCue Pro purchase</li>
+</ul>
 
-    <p>
-      StoreCue uses your device location to provide location-based shopping reminders.
-    </p>
+<h2>6. Third-party services</h2>
+<p>SpotCue sends data to third parties only in these cases:</p>
+<ul>
+<li><strong>Place search (Google Places).</strong> When you search for a store or address, the text you type and a location used to rank nearby results are sent to Google.</li>
+<li><strong>Nearby store discovery (Google Places).</strong> For a category reminder such as "any pharmacy", the coordinates of your current location and the category are sent to Google to find nearby stores.</li>
+<li><strong>Address lookup.</strong> To turn addresses into coordinates and back, SpotCue uses your device's geocoding service, which is typically provided by Google.</li>
+<li><strong>Maps (Google Maps SDK).</strong> The map picker and map previews are served by Google Maps Platform, which receives standard technical information such as your IP address and device details.</li>
+<li><strong>Directions.</strong> If you tap a directions option, SpotCue opens Google Maps (or your browser) with the start and destination coordinates in the link.</li>
+<li><strong>Connectivity check.</strong> To tell whether you are online, SpotCue requests small public web addresses (for example Cloudflare, Google and Apple connectivity-check pages). Those sites can see your IP address. No personal data is sent, and losing the connection never stops reminders.</li>
+<li><strong>Purchases (Google Play).</strong> SpotCue Pro is a one-time purchase handled by Google Play. We never see your payment details. Google tells the app whether the purchase is valid, and "Restore Purchases" asks Google Play for your purchase record.</li>
+<li><strong>Google Play services.</strong> Location and background features rely on Google Play services on your device.</li>
+</ul>
+<p>Google handles this data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We do not send your errand names, list items, notes or notification history to any third party.</p>
 
-    <p>This includes:</p>
+<h2>7. Background services</h2>
+<p>SpotCue runs a background location service to keep geofences active and deliver reminders. It may run while the app is minimized, closed or not in use, shows an ongoing notification while active, and restarts after your device reboots. You can stop it by removing your errands or by revoking location permission.</p>
 
-    <ul>
-      <li>Foreground location access</li>
-      <li>Background location access</li>
-      <li>Geofence monitoring around saved store locations</li>
-    </ul>
+<h2>8. Data sharing and advertising</h2>
+<p>We do not sell or rent your personal information. The app contains no advertising and no third-party advertising SDK, and we do not share your errands or location history with advertisers or data brokers. SpotCue does not send analytics or crash reports to us or to anyone else. Data is processed by third parties only as described in section 6.</p>
 
-    <p>Location data is used only to:</p>
+<h2>9. Exporting and backing up your data</h2>
+<p>In Settings you can copy your data as JSON to your clipboard:</p>
+<ul>
+<li><strong>Export all data (JSON)</strong> copies your reminders and preferences without exact coordinates.</li>
+<li><strong>Create full local backup</strong> copies a complete backup that includes exact saved locations, notification history and location logs. Treat it as sensitive.</li>
+</ul>
+<p>Where you paste or store that text is up to you, and other apps on your device may be able to read the clipboard while it is there. "Restore full local backup" replaces the data on this device with a backup you paste in. SpotCue does not upload backups anywhere.</p>
 
-    <ul>
-      <li>Detect when you are near a saved store</li>
-      <li>Trigger reminder notifications</li>
-      <li>Improve reminder accuracy</li>
-    </ul>
+<h2>10. Data security</h2>
+<p>App data is kept in local storage on your device, protected by your device's own security. Requests to Google use encrypted HTTPS connections. We take reasonable measures to protect your data, but no method of electronic storage or transmission is completely secure.</p>
 
-    <p>
-      We do not sell or share your location data with third parties.
-    </p>
+<h2>11. Data retention and deletion</h2>
+<p>We keep none of your data, because we do not receive it. Data stored by SpotCue, including saved places and location logs, stays on your device until you remove it or uninstall the app. You can delete a single errand in the app. To remove everything, use <strong>Settings &gt; Clear all data</strong> (this permanently deletes your lists, history and location logs), clear the app's storage in your device settings, or uninstall SpotCue. Data Google receives through the services in section 6 is governed by Google's policy. For help, email dev.owaismustafa@gmail.com.</p>
 
-    <h2>2. Notifications</h2>
+<h2>12. Children's privacy</h2>
+<p>SpotCue is not directed at children under 13, and we do not knowingly collect their personal information.</p>
 
-    <p>
-      StoreCue sends local notifications on your device when you enter a saved store area.
-    </p>
+<h2>13. Changes to this policy</h2>
+<p>We may update this policy from time to time. Changes take effect when the updated version is published on this page, with a new "Last updated" date.</p>
 
-    <p>
-      Notifications are generated locally on your device and are used solely
-      for shopping reminder functionality.
-    </p>
-
-    <h2>3. Data Storage</h2>
-
-    <p>
-      StoreCue stores data locally on your device using secure local storage technologies.
-    </p>
-
-    <p>Stored data may include:</p>
-
-    <ul>
-      <li>Shopping lists</li>
-      <li>Store locations</li>
-      <li>Reminder settings</li>
-      <li>Notification history</li>
-      <li>App preferences</li>
-      <li>Location logs for debugging</li>
-    </ul>
-
-    <p>
-      This information remains on your device unless removed by you or deleted
-      when uninstalling the app.
-    </p>
-
-    <h2>4. Permissions Used</h2>
-
-    <p>StoreCue may request the following permissions:</p>
-
-    <h3>Location Permissions</h3>
-
-    <ul>
-      <li>Precise location</li>
-      <li>Approximate location</li>
-      <li>Background location access</li>
-    </ul>
-
-    <p>
-      These permissions are required to detect nearby stores and trigger reminders
-      even when the app is not actively open.
-    </p>
-
-    <h3>Notification Permission</h3>
-
-    <p>
-      Used to send shopping reminder alerts.
-    </p>
-
-    <h3>Activity Recognition Permission</h3>
-
-    <p>
-      Used to improve geofence and background location reliability on supported devices.
-    </p>
-
-    <h2>5. Background Services</h2>
-
-    <p>
-      StoreCue uses background services to maintain geofence monitoring and deliver
-      reminders reliably.
-    </p>
-
-    <p>
-      These services may continue running while the app is minimized or not actively in use.
-    </p>
-
-    <h2>6. Third-Party Services</h2>
-
-    <p>
-      StoreCue may use third-party libraries and platform services including:
-    </p>
-
-    <ul>
-      <li>Google Maps Platform</li>
-      <li>Google Play Services</li>
-      <li>Flutter plugins for notifications and geofencing</li>
-    </ul>
-
-    <p>
-      These services may process limited technical information required for app functionality.
-    </p>
-
-    <p>
-      Please review their respective privacy policies for additional details.
-    </p>
-
-    <h2>7. Data Sharing</h2>
-
-    <p>We do not:</p>
-
-    <ul>
-      <li>Sell personal information</li>
-      <li>Rent user data</li>
-      <li>Share your shopping lists or location history with advertisers</li>
-    </ul>
-
-    <p>
-      Your data remains primarily stored on your device.
-    </p>
-
-    <h2>8. Data Security</h2>
-
-    <p>
-      We take reasonable measures to protect stored information and minimize unnecessary data collection.
-    </p>
-
-    <p>
-      However, no method of electronic storage or transmission is completely secure.
-    </p>
-
-    <h2>9. Children’s Privacy</h2>
-
-    <p>
-      StoreCue is not directed toward children under the age of 13.
-    </p>
-
-    <p>
-      We do not knowingly collect personal information from children.
-    </p>
-
-    <h2>10. Your Choices</h2>
-
-    <p>You can:</p>
-
-    <ul>
-      <li>Disable location permissions at any time from device settings</li>
-      <li>Disable notifications</li>
-      <li>Delete stored shopping lists</li>
-      <li>Uninstall the app to remove locally stored data</li>
-    </ul>
-
-    <p>
-      Please note that disabling certain permissions may limit app functionality.
-    </p>
-
-    <h2>11. Changes to This Privacy Policy</h2>
-
-    <p>
-      We may update this Privacy Policy from time to time.
-    </p>
-
-    <p>
-      Changes will become effective when the updated policy is published.
-    </p>
-
-  </div>
+<h2>14. Contact</h2>
+<p>For privacy questions about SpotCue, contact Khyberix at <a href="mailto:dev.owaismustafa@gmail.com">dev.owaismustafa@gmail.com</a>.</p>
 </body>
-
 </html>
